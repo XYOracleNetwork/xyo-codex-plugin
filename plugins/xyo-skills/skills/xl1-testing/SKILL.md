@@ -3,7 +3,7 @@ name: xl1-testing
 description: >
   How to test and verify XL1 work — choosing and running the right verification
   approach. Groups headless verification methods: Sequence testnet verification
-  (in-process seed-phrase signer), local dev-chain verification (public xl1 CLI
+  (in-process seed-phrase signer), local dev-chain verification (public XL1 CLI
   or vitest-owned chains via public @xyo-network/dapp-kit-vitest-config local-xl1
   / api-local), composed local chain +
   Aries data-store verification, full local dApp backend verification
@@ -15,7 +15,7 @@ description: >
   browser tests, or set up unattended / CI testing. Owns the dApp Definition
   of Done gate, required before reporting any XL1 dApp work complete.
 metadata:
-  version: 1.1.50 # x-release-please-version
+  version: 1.1.51 # x-release-please-version
   layer: 7
 ---
 
