@@ -6,8 +6,8 @@ description: >-
   a worked example, and implementation package boundaries. A specification-only
   draft and Statement Graph, an implemented protocol, illustrate both stages.
 metadata:
-  version: 1.1.52 # x-release-please-version
-  layer: 10
+  version: 1.1.53 # x-release-please-version
+  layer: 11
 ---
 
 # XYO sub-protocols on XL1
